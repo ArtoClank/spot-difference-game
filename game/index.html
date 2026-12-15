@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Look — the same place, moments later</title>
+<meta name="description" content="A spot-the-difference game where every difference is a small event that just happened: a cat moved chairs, the sign flipped, a lantern was lit.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #171222; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" aria-label="Second Look, a spot the difference game. Two pictures of the same place side by side; click what changed in either picture. Keys: H hint, Z zoom lens, T timed mode, D daily hunt, R restart."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
